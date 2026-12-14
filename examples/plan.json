@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"id": "evidence", "tool": "retrieve", "args": {"query": "Cedar Harbor observatory pedestrian path", "k": 1}},
+    {"id": "start", "tool": "geocode", "args": {"query": "Cedar Harbor terminal"}},
+    {"id": "end", "tool": "geocode", "args": {"query": "Cedar Harbor observatory"}},
+    {"id": "distance", "tool": "calculate", "args": {"operation": "distance_km", "start": {"$ref": "start"}, "end": {"$ref": "end"}}},
+    {"id": "time", "tool": "calculate", "args": {"operation": "travel_minutes", "distance_km": {"$ref": "distance.value"}, "speed_kmh": 5}}
+  ]
+}

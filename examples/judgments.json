@@ -1,0 +1,5 @@
+[
+  {"query": "Cedar Harbor observatory astronomy lectures", "relevant": ["harbor.txt#0"]},
+  {"query": "museum historic ceramics admission", "relevant": ["museum.txt#0"]},
+  {"query": "greenhouse orchids botanical tours", "relevant": ["garden.txt#0"]}
+]

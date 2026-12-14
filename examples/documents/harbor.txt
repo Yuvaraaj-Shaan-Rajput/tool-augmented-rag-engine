@@ -1,0 +1,1 @@
+The fictional town of Cedar Harbor has a ferry terminal and a coastal observatory. The observatory hosts astronomy lectures on Fridays. A pedestrian path connects the terminal with the observatory. Walking speed is assumed to be five kilometers per hour for this example.

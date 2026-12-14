@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "scope": "offline local execution"
+  },
+  "tests": {
+    "passed": 30,
+    "skipped": 1,
+    "skip_reason": "FAISS unavailable"
+  },
+  "demo": {
+    "status": "ok",
+    "steps": 5,
+    "distance_km": 1.1119492664455874,
+    "estimated_minutes": 13.34339119734705,
+    "assumed_speed_kmh": 5,
+    "fixture": "synthetic"
+  },
+  "retrieval_smoke_test": {
+    "k": 1,
+    "queries": 3,
+    "mean_precision": 1.0,
+    "mean_recall": 1.0,
+    "mrr": 1.0,
+    "details": [
+      {
+        "query": "Cedar Harbor observatory astronomy lectures",
+        "precision": 1.0,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query": "museum historic ceramics admission",
+        "precision": 1.0,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query": "greenhouse orchids botanical tours",
+        "precision": 1.0,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    ]
+  }
+}
